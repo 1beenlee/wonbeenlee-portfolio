@@ -4010,3 +4010,38 @@ body.modal-open {
   color: var(--teal) !important;
   transform: translate(1px, -1px);
 }
+
+/* ==========================================================================
+   Canonical Hub Banner
+   ========================================================================== */
+.canonical-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px 12px;
+  width: 100%;
+  padding: 9px max(24px, calc((100vw - var(--max)) / 2));
+  border-bottom: 1px solid var(--line);
+  background: var(--paper-muted);
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+  text-align: center;
+}
+
+.canonical-banner-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent);
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 1px solid transparent;
+  transition: border-color 180ms ease, opacity 180ms ease;
+}
+
+.canonical-banner-link:hover {
+  border-bottom-color: var(--accent);
+  opacity: 0.9;
+}

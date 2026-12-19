@@ -170,6 +170,7 @@ function App() {
 
   return (
     <div className="app-shell">
+      <CanonicalBanner locale={copy.meta.locale} />
       <Header
         copy={copy}
         languageHref={languageHref}
@@ -454,6 +455,40 @@ function Footer({ copy }: { copy: SiteCopy }) {
         <span>{copy.footer.backToTop}</span>
       </a>
     </footer>
+  );
+}
+
+const CANONICAL_CAREER_URL = "https://wonbeen.com/career/";
+
+const canonicalBannerCopy: Record<Locale, { ariaLabel: string; message: string; linkLabel: string }> = {
+  ko: {
+    ariaLabel: "최신 커리어 허브 안내",
+    message: "아카이브된 독립 포트폴리오입니다. 최신 커리어 정보는 여기에서 확인하실 수 있습니다.",
+    linkLabel: "wonbeen.com/career/"
+  },
+  en: {
+    ariaLabel: "Canonical career hub notice",
+    message: "This is an archived standalone portfolio. For the latest career information, visit",
+    linkLabel: "wonbeen.com/career/"
+  },
+  ja: {
+    ariaLabel: "最新キャリアハブの案内",
+    message: "アーカイブされた独立ポートフォリオです。最新のキャリア情報はこちらのハブをご覧ください。",
+    linkLabel: "wonbeen.com/career/"
+  }
+};
+
+function CanonicalBanner({ locale }: { locale: Locale }) {
+  const banner = canonicalBannerCopy[locale];
+
+  return (
+    <aside className="canonical-banner" aria-label={banner.ariaLabel}>
+      <span>{banner.message}</span>
+      <a className="canonical-banner-link" href={CANONICAL_CAREER_URL}>
+        <span>{banner.linkLabel}</span>
+        <ExternalLink size={13} aria-hidden="true" />
+      </a>
+    </aside>
   );
 }
 
