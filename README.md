@@ -2,7 +2,7 @@
 
 This public repository contains a standalone, multilingual portfolio website for Wonbeen Lee, a Global Product Manager working on enterprise procurement SaaS and Agentic AI.
 
-- **Primary, newer public Career hub:** [PAOS Career](https://personal-ai-ops.vercel.app/wbeen/career/)
+- **Primary, newer public Career hub:** [PAOS Career](https://wonbeen.com/career/)
 - **Standalone portfolio website:** [Wonbeen Lee Portfolio](https://wonbeenlee-portfolio.vercel.app/public/ja)
 - **LinkedIn:** [Profile and activity](https://www.linkedin.com/in/wonbeenlee/recent-activity/all/)
 
